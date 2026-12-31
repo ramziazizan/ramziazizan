@@ -1,0 +1,144 @@
+name: Update Top Languages SVG
+
+on:
+  schedule:
+    - cron: "0 0 * * 0" # Tiap hari Minggu jam 00:00 UTC
+  workflow_dispatch: # Bisa dipicu manual dari tab Actions
+
+permissions:
+  contents: write
+
+jobs:
+  build-top-langs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate assets/top-langs.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_OWNER: ramziazizan
+        run: |
+          node -e '
+          const fs = require("fs");
+          const path = require("path");
+
+          const owner = process.env.GITHUB_OWNER;
+          const token = process.env.GITHUB_TOKEN;
+          const headers = {
+            "User-Agent": "ramziazizan-top-langs-svg",
+            ...(token ? { Authorization: `Bearer ${token}` } : {})
+          };
+
+          const esc = (s) => String(s)
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;");
+
+          async function fetchAllRepos() {
+            const repos = [];
+            let page = 1;
+            while (true) {
+              const res = await fetch(`https://api.github.com/users/${owner}/repos?per_page=100&type=owner&page=${page}`, { headers });
+              if (!res.ok) throw new Error(`Repos API error: ${res.status}`);
+              const data = await res.json();
+              if (!Array.isArray(data) || data.length === 0) break;
+              repos.push(...data.filter((r) => !r.fork && !r.archived));
+              if (data.length < 100) break;
+              page += 1;
+            }
+            return repos;
+          }
+
+          async function run() {
+            const repos = await fetchAllRepos();
+            const totals = {};
+
+            for (const repo of repos) {
+              const res = await fetch(repo.languages_url, { headers });
+              if (!res.ok) continue;
+              const langs = await res.json();
+              for (const [lang, bytes] of Object.entries(langs)) {
+                totals[lang] = (totals[lang] || 0) + bytes;
+              }
+            }
+
+            const sorted = Object.entries(totals)
+              .sort((a, b) => b[1] - a[1])
+              .slice(0, 6);
+
+            const totalBytes = sorted.reduce((acc, [, v]) => acc + v, 0) || 1;
+            const palette = ["#F5DEB3", "#D8C39E", "#B8A98E", "#93A3B1", "#6D8196", "#4F6272"];
+
+            // Build stacked progress bar
+            let barX = 28;
+            const barWidth = 798;
+            const barY = 66;
+            const barH = 12;
+
+            const segments = sorted.map(([lang, bytes], i) => {
+              const pct = bytes / totalBytes;
+              const w = i === sorted.length - 1
+                ? Math.max(0, 28 + barWidth - barX)
+                : Math.max(4, Math.round(barWidth * pct));
+              const color = palette[i % palette.length];
+              const rect = `<rect x="${barX}" y="${barY}" width="${w}" height="${barH}" fill="${color}"/>`;
+              barX += w;
+              return { lang, pct: (pct * 100).toFixed(1), color, rect };
+            });
+
+            // 2-column compact legend
+            const rows = segments.map((item, idx) => {
+              const col = idx % 2;
+              const row = Math.floor(idx / 2);
+              const x = col === 0 ? 28 : 438;
+              const y = 108 + row * 28;
+              return `
+                <circle cx="${x + 6}" cy="${y - 4}" r="5" fill="${item.color}"/>
+                <text x="${x + 20}" y="${y}" fill="#E5E7EB" font-family="\x27Segoe UI\x27, -apple-system, Roboto, Arial, sans-serif" font-size="13.5" font-weight="600">${esc(item.lang)}</text>
+                <text x="${x + 388}" y="${y}" text-anchor="end" fill="#9CA3AF" font-family="\x27Segoe UI\x27, -apple-system, Roboto, Arial, sans-serif" font-size="13">${item.pct}%</text>
+              `;
+            }).join("\n");
+
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="854" height="196" viewBox="0 0 854 196">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E252B"/>
+      <stop offset="100%" stop-color="#36454F"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="28" y="${barY}" width="${barWidth}" height="${barH}" rx="6" ry="6"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="853" height="195" rx="16" ry="16" fill="url(#bg)" stroke="#F5DEB3" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="28" y="40" fill="#F5DEB3" font-family="\x27Segoe UI\x27, -apple-system, Roboto, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.6">Top Languages</text>
+  <g clip-path="url(#barClip)">
+    ${segments.map((s) => s.rect).join("\n    ")}
+  </g>
+  ${rows}
+</svg>
+`;
+
+            fs.mkdirSync("assets", { recursive: true });
+            fs.writeFileSync(path.join("assets", "top-langs.svg"), svg, "utf8");
+          }
+
+          run().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          '
+
+      - name: Commit and push assets/top-langs.svg
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/top-langs.svg
+          if git diff --staged --quiet; then
+            echo "No changes in assets/top-langs.svg"
+          else
+            git commit -m "chore: update assets/top-langs.svg"
+            git push
+          fi
