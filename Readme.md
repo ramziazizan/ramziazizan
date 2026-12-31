@@ -112,6 +112,11 @@
   <img src="https://streak-stats.demolab.com?user=ramziazizan&hide_border=true&background=1E252B&stroke=36454F&ring=F5DEB3&fire=F5DEB3&currStreakLabel=F5DEB3&sideLabels=D1D5DB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&card_width=854&border_radius=16" width="100%" alt="GitHub Streak"/>
 </div>
 
+<!-- TOP LANGUAGES -->
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramziazizan&layout=compact&langs_count=6&hide_border=true&bg_color=1E252B&title_color=F5DEB3&text_color=D1D5DB&border_radius=16" width="100%" alt="Top Languages"/>
+</div>
+
 <br/>
 
 <!-- ACTIVITY GRAPH -->
