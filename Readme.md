@@ -114,7 +114,7 @@
 
 <!-- TOP LANGUAGES -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramziazizan&layout=compact&langs_count=6&hide_border=true&bg_color=1E252B&title_color=F5DEB3&text_color=D1D5DB&border_radius=16" width="100%" alt="Top Languages"/>
+  <img src="https://raw.githubusercontent.com/ramziazizan/ramziazizan/main/assets/top-langs.svg" width="100%" alt="Top Languages"/>
 </div>
 
 <br/>
