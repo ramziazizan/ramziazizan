@@ -92,7 +92,7 @@
   <img src="https://img.shields.io/badge/Azure_AI-AI--102_Candidate-1E252B?style=for-the-badge&logo=microsoftazure&logoColor=F5DEB3&labelColor=36454F" alt="Azure AI"/>&nbsp;
   <img src="https://img.shields.io/badge/Google-Gemini_Certified-1E252B?style=for-the-badge&logo=googlegemini&logoColor=F5DEB3&labelColor=36454F" alt="Gemini Certified"/>&nbsp;
   <img src="https://img.shields.io/badge/Coding_Camp-2026_Full--Stack-1E252B?style=for-the-badge&logo=react&logoColor=F5DEB3&labelColor=36454F" alt="Coding Camp 2026"/>&nbsp;
-  <img src="https://img.shields.io/badge/Research-Schoolars-1E252B?style=for-the-badge&logo=googlescholar&logoColor=F5DEB3&labelColor=36454F" alt="Research"/>
+  <img src="https://img.shields.io/badge/Research-Scholars-1E252B?style=for-the-badge&logo=googlescholar&logoColor=F5DEB3&labelColor=36454F" alt="Research"/>
   <img src="https://komarev.com/ghpvc/?username=ramziazizan&label=PROFILE+VIEWS&color=36454F&labelColor=1E252B&style=for-the-badge" alt="Visitor Counter"/>
 </div>
 
