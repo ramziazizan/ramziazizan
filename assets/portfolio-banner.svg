@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="100" viewBox="0 0 854 100">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E252B" />
+      <stop offset="100%" stop-color="#36454F" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="853" height="99" rx="16" ry="16" fill="url(#bg)" stroke="#F5DEB3" stroke-opacity="0.18" stroke-width="1" />
+  <text x="427" y="46" text-anchor="middle" fill="#F5DEB3" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="3">ZARCHIVE.MY.ID</text>
+  <text x="427" y="73" text-anchor="middle" fill="#D1D5DB" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0.5">Explore Selected Works →</text>
+</svg>

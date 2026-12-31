@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="130" viewBox="0 0 854 130">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E252B" />
+      <stop offset="100%" stop-color="#36454F" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="853" height="129" rx="16" ry="16" fill="url(#bg)" stroke="#F5DEB3" stroke-opacity="0.18" stroke-width="1" />
+  <text x="427" y="60" text-anchor="middle" fill="#F5DEB3" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="4">RAMZI AZIZAN</text>
+  <text x="427" y="94" text-anchor="middle" fill="#D1D5DB" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="2.2" opacity="0">
+    FULL-STACK WEB DEVELOPER
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.28;0.33;1" dur="9s" repeatCount="indefinite" />
+  </text>
+  <text x="427" y="94" text-anchor="middle" fill="#D1D5DB" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="2.2" opacity="0">
+    AI &amp; CLOUD ENTHUSIAST
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.38;0.61;0.66;1" dur="9s" repeatCount="indefinite" />
+  </text>
+  <text x="427" y="94" text-anchor="middle" fill="#D1D5DB" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="2.2" opacity="0">
+    COMPSCIE · UIN SUMATERA UTARA
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.71;0.94;1" dur="9s" repeatCount="indefinite" />
+  </text>
+</svg>
