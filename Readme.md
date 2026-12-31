@@ -119,8 +119,6 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramziazizan&bg_color=1E252B&color=F5DEB3&line=F5DEB3&point=FFFFFF&area=true&area_color=36454F&hide_border=true&radius=16" width="100%" alt="Activity Graph"/>
 </div>
 
-<br/>
-
 <!-- WAVE FOOTER -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/ramziazizan/ramziazizan/main/assets/footer-wave.svg" width="100%" alt="Footer Wave"/>
