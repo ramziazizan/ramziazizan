@@ -72,17 +72,6 @@
   </tr>
 </table>
 
-<br/>
-
-<!-- GITHUB STATS -->
-<h3 align="center">GitHub Activity</h3>
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ramziazizan&show_icons=true&hide_border=true&bg_color=1E252B&title_color=F5DEB3&icon_color=F5DEB3&text_color=D1D5DB&rank_icon=github" alt="GitHub Stats" />
-  <img height="160" src="https://streak-stats.demolab.com?user=ramziazizan&hide_border=true&background=1E252B&stroke=36454F&ring=F5DEB3&fire=F5DEB3&currStreakLabel=F5DEB3&sideLabels=D1D5DB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Streak" />
-</div>
-
-<br/>
-
 <!-- PACMAN CONTRIBUTION GRAPH -->
 <div align="center">
   <picture data-importer="pacman">
@@ -90,6 +79,14 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramziazizan/ramziazizan/pacman-output/pacman-contribution-graph.svg?game=pacman">
     <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ramziazizan/ramziazizan/pacman-output/pacman-contribution-graph.svg?game=pacman">
   </picture>
+</div>
+
+<br/>
+
+<!-- GITHUB STATS -->
+<h3 align="center">GitHub Activity</h3>
+<div align="center">
+  <img height="160" src="https://streak-stats.demolab.com?user=ramziazizan&hide_border=true&background=1E252B&stroke=36454F&ring=F5DEB3&fire=F5DEB3&currStreakLabel=F5DEB3&sideLabels=D1D5DB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Streak" />
 </div>
 
 <br/>
