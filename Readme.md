@@ -5,6 +5,15 @@
   <img src="https://raw.githubusercontent.com/ramziazizan/ramziazizan/main/14.gif" alt="Header Animation" width="100%" style="max-width: 850px; border-radius: 10px;"/>
 </div>
 
+<!-- PACMAN CONTRIBUTION GRAPH -->
+<div align="center">
+  <picture data-importer="pacman">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramziazizan/ramziazizan/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramziazizan/ramziazizan/pacman-output/pacman-contribution-graph.svg?game=pacman">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ramziazizan/ramziazizan/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  </picture>
+</div>
+
 <br/>
 
 <!-- ABOUT ME -->
@@ -20,7 +29,7 @@
     <a href="mailto:ramziazzn12@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-36454F?style=for-the-badge&logo=gmail&logoColor=F5DEB3" alt="Gmail"/>
     </a>
-    <a href="https://www.instagram.com/gree.zii">
+    <a href="https://www.instagram.com/saya_ramzii">
       <img src="https://img.shields.io/badge/Instagram-36454F?style=for-the-badge&logo=instagram&logoColor=F5DEB3" alt="Instagram"/>
     </a>
   </p>
@@ -71,15 +80,6 @@
     </td>
   </tr>
 </table>
-
-<!-- PACMAN CONTRIBUTION GRAPH -->
-<div align="center">
-  <picture data-importer="pacman">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramziazizan/ramziazizan/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramziazizan/ramziazizan/pacman-output/pacman-contribution-graph.svg?game=pacman">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ramziazizan/ramziazizan/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  </picture>
-</div>
 
 <br/>
 
